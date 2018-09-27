@@ -246,7 +246,7 @@ https://www.nature.com/articles/nrn1105
 
 | OBI-ROBOT |      function    |cost	|Dimensions	|Mechanism	|components|limitation	|refrence|
 |----------------|------------------|-----------|---------------|---------------|----------|------------|--------|
-| OBI-ROBOT |  precision pinch | 4000-5000 | 4-5 degrees of freedom | mechanism in artificial limb |terminal device|	straining | https://www.youtube.com/watch?v=vFymKqUwodY |
+| OBI-ROBOT |  precision pinch | 4000-5000 | 4-5 degrees of freedom | mechanism in artificial finger |terminal device|	straining | https://www.youtube.com/watch?v=vFymKqUwodY |
 | OBI-ROBOT |Finger pointing  |4000-5000  |3d translation ,3d orientation |complexities releated to movements |		Joints |Difficult to control 6 freedom of degree |https://www.youtube.com/watch?v=Al5RhaJgxxU |
 | OBI-ROBOT |Power grip | 4000-5000 |4d hand shaping | replace missing arm below the elbow |Metal shafts and customized carbon fiber structure |	*	|     *    |
 | OBI-ROBOT |Hook grip |4000-5000 |     *     |      *     |Micro-processors |     *    |     *     |		
