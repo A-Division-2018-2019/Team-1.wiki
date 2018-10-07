@@ -2,7 +2,15 @@
  ## Need statement 1
   People with special needs are Divyangs need assistance for their day-to-day activities like eating, buttoning the shirt, combing, wearing shoes, drinking. Design a way to help such people to carry-out their day–to-day activities without assistance of another person .your solution should concentrate on the ease and comfort of the user.
 # Literature Survey
+https://drive.google.com/open?id=1GEORr3qXmE6vCb6D6msSoadW5X0nkgLL
 
+https://drive.google.com/open?id=1tYwdKTuZcg0C9QlFaEBiINESq-faEeHi
+
+https://drive.google.com/open?id=1wO4RPzRH57Do7wNOYawsrHaQ35461xUy
+
+https://drive.google.com/open?id=1MTHkPMKZuEHLRNZidwfhvvgfRkrsgKNY
+
+https://drive.google.com/open?id=1YBM6pkdVhjlL2W10ooPMLJEoGbXp1OOp
 
 
 
@@ -22,6 +30,8 @@
 
 ## Neuro arm and IMRI
 
+https://drive.google.com/open?id=1tYwdKTuZcg0C9QlFaEBiINESq-faEeHi
+
 NeuroArm is a surgical robot. It was specifically designed for neurosurgery and can perform both microsurgery and stereotaxy. It was designed to be image-guided and can perform procedures inside an MRI. NeuroArm includes two remote detachable manipulators on a mobile base, a workstation and a system control cabinet. For biopsy-stereotaxy, either the left or right arm is transferred to an extension board that attaches to the OR table. The procedure is performed with image-guidance, as MR images are acquired in near real-time. The end-effectors interface with surgical tools which are based on standard neurosurgical instruments.
 
  
@@ -36,6 +46,8 @@ Department of Surgical Sciences, Eye Clinic, University of Torino, Turin, Italy
 Background: Robot-assisted surgery has revolutionized many surgical subspecialties, mainly where procedures have to be performed in confined, difficult to visualize spaces. Despite advances in general surgery and neurosurgery, in vivo application of robotics to ocular surgery is still in its infancy, owing to the particular complexities of microsurgery. The use of robotic assistance and feedback guidance on surgical maneuvers could improve the technical performance of expert surgeons during the initial phase of the learning curve.
 Evidence acquisition: We analyzed the advantages and disadvantages of surgical robots, as well as the present applications and future outlook of robotics in neurosurgery in brain areas related to vision and ophthalmology. 
 
+https://drive.google.com/open?id=1Upwiapr49QAKfuZdcsJzwukFlvNWom4p
+
 Raffaele Nuzzi, Luca Brusasco
 
 Department of Surgical Sciences, Eye Clinic, University of Torino, Turin, Italy
@@ -49,6 +61,7 @@ We analyzed the advantages and disadvantages of surgical robots, as well as the 
 
 ## FOI pioneers robotic spine surgery	
  
+https://drive.google.com/open?id=12-r0SG9SB95T54MFi6hnytpIdJyj0cgc
 
 Only three surgeons in the Tampa Bay area of Florida are performing robotic spine surgery…and they’re all at the Florida Orthopaedic Institute (FOI). The surgeons are using technology from Mazor Robotics Ltd, and are seeing lower radiation exposure and higher accuracy among implant cases.
 
@@ -65,6 +78,7 @@ Clifton Strickland recently underwent this surgery at Florida Orthopaedic Instit
 
 ## Heart lung machine
 
+https://drive.google.com/open?id=1l_maidHRRhwGFFYtuUxJIUNHRe6t6Hmk
 
 IT is to extra-corporeal circulation that cardiac surgery owes its present momentum. Without this system of circulating blood outside the body through a variety of pumps and oxygenating devices, it is fair to say that no adequate access to the interior of the heart could have been obtained. Correction of congenital defects within the heart demands that the interior of its cavities be available without the obscuring presence of blood and,further, that the heart be temporarily rested from its burden of carrying on circulation during this time. Hypothermia alone has not offered more than a small increase in access to the interior of the heart and it is the development of the heartlung machine that has most advanced intracardiac surgery. It is perhaps difficult to decide the beginning of this development, but it is generally accepted that the pioneer work of J. H. Gibbon Jnr. in Philadelphia in I937 (Gibbon, 1937) should be so regarded though S. S. Brukhonenko in Moscow has also claims to be considered the father of the heart-lung machine (Brukhonenko,1929). But it was not until I953 that Gibbon reported the repair, under direct vision, of an inter-atrial septal defect. The patient, an adult woman, recovered completely. The normal circulation was excluded from the heart for 25 min., the heart's function and that of the lungs being imitated successfully by a heart-lung machine.
 
@@ -76,21 +90,27 @@ IT is to extra-corporeal circulation that cardiac surgery owes its present momen
 
 ## A Haptic Robot
 
+https://drive.google.com/open?id=14_rFrlVqLlZGUbUnOFt9vrSQrq0ZVL0O
+
 Haptic virtual fixtures are software-generated force and position signals applied to human operators in order to improve the safety, accuracy, and speed of robot-assisted manipulation tasks. Virtual fixtures are effective and intuitive because they capitalize on both the accuracy of robotic systems and the intelligence of human operators. In this paper, we discuss the design, analysis, and implementation of two categories of virtual fixtures: guidance virtual fixtures, which assist the user in moving the manipulator along desired paths or surfaces in the workspace, and forbidden-region virtual fixtures, which prevent the manipulator from entering into forbidden regions of the workspace. Virtual fixtures are analysed in the context of both cooperative manipulation and telemanipulation systems, considering issues related to stability, passivity, human modelling, and applications.
 
 
 ### Standers
 
+https://drive.google.com/open?id=1fWWmaNLtmMw1nFdd7ViGtXjUpb7JnDXs
 
 An improved movable support bar which is mounted by an upstanding support tube to aid disabled or invalid persons. The movable support bar includes a pivotal support arm mounted into the support tube which is securely retained in the support tube and can be adjusted in height relative to the support tube. The pivotal support arm can be rotated freely between positions by lifting the pivotal support arm or can include a trigger.
 The pivotal support arm is retained in the support tube by a bushing mounted in the support tube and retaining pins extending through the pivotal support arm above and below the bushing. The upper pin is secured in slots in the bushing surface to fix the positions of the pivotal support arm. The support tube can be mounted onto a floor surface by a base support member or onto a bed frame by a flange.
     
 ## Personal Assistive bathing device
 
+https://drive.google.com/open?id=1fWWmaNLtmMw1nFdd7ViGtXjUpb7JnDXs
 
 Bathroom Aids are essential for people with mobility impairments. Bath seats, transfer benches and bath boards, in combination with hand held showers, allow people to sit down while bathing to increase comfort and safety. Raised toilet seats make a toilet higher, making it easier for a person to stand up. Grab bars and toilet safety frames will also help to make bathrooms safer.
 
 ## Arm Motorized Walker
+
+https://drive.google.com/open?id=11Ji5mA43VJ5uvaOqYVf5sOoe80ttAirF
 
 ### BACKGROUND:
 A hemiplegic stroke survivor with a moderate to severe gait disturbance may have difficulty walking using a one-arm walker. This study aimed to test the safety and feasibility of a prototype one-arm motorized walker that uses a power-driven device to provide gait assistance to hemiplegic stroke survivors with moderate to severe gait disturbances.
@@ -104,6 +124,7 @@ The walker consists of a frame platform including a handle, electric motor for d
 
 ## Mobility Scooter
 
+https://drive.google.com/open?id=1tOc94sTh9lxm51hj72FtHN_7LrHGtTjE
 
 A mobility scooter has a seat over three, four or now five wheels, a flat area or foot plates for the feet, and handlebars or a delta-style steering arrangement in front to turn one, two or three steerable wheels. The seat may swivel to allow access when the front is blocked by the handlebars. Mobility scooters are usually battery powered. A battery or two is stored on board the scooter and is charged via an on board or separate battery charger unit from standard electric power. Gasoline-powered scooters may also be available in some countries, though they are rapidly being replaced by electric models. User-powered propelled by a lever used in a push-pull rowing motion to provide exercise and mobility at the same time.
 
@@ -112,6 +133,8 @@ The tiller, with forward/reverse directions and speed controls, is the steering 
 The first crude mobility scooter was introduced in 1954 and was billed by Sears as an electric wheelchair, but it had more in common with mobility scooter with its large seat, extra large battery capacity and three-wheel design. It was not a commercial success.
 
 ## Standing Wheelchair
+
+https://drive.google.com/open?id=129OLf7AeHKDgcX5BRa7p6XV7dx6C1F7j
 
 A standing wheelchair is a type of assistive technology, similar to a standing frame, that allows a wheelchair user to raise the chair from a seated to a standing position. The standing wheelchair supports the person in an upright or standing position and enables interaction with people and objects at eye level. Standing Wheelchair:
 
@@ -123,13 +146,17 @@ Standing wheelchairs are used by people with either paraplegia or quadriplegia a
 # Existing solutions 
 ## (1)Eye controlled robotic arm
 
+https://drive.google.com/open?id=16oz93R5Mcw9zIXRJ97SxQSQVgbK71lvH
+
   Six electrical- and computer-engineering students from North eastern University thought that robotics’ most useful creation should be used in more ways to assist mankind. And so they hacked together a robotic feeding arm that you can control with your just eyes.
 
 The team’s Eye-Controlled Robotic Arm Feeding Technology (iCraft for short) was designed to help elderly and disabled users who have difficulty feeding themselves. The system uses a relatively simple eye-tracking solution; to use it, all you have to do is look towards the box with the corresponding food you would like to eat and the robotic arm does the rest (okay, you still have to lean your head slightly forward).
 
 ## (2)OBI ROBOTIC ARM
 
+https://drive.google.com/open?id=1-9aOf0uDkT0oxCLyT9xpLhKn5lFo5sle
 
+https://drive.google.com/open?id=19TshsiQqlz3BL4MAttM-GU9IByx3WtIq
 
 
 
@@ -138,16 +165,23 @@ The simple act of eating a meal will become more dignified and enjoyable for man
 
 ## (3)The mind controlled bionic arm with a sense of touch.
 
+https://drive.google.com/open?id=1NdoRIYWZQRsEJTFwbn-GTOxAv-7NcTyD
 
  Modular Prosthetic Limb, an advanced robotic arm controlled by thought and developed in part by scientists and engineers at Johns Hopkins University's Applied Physics Laboratory.
 But the advancement of brain machine interfaces doesn't come easily, and in true cybernetic fashion, development of the most advanced bionic limb in the world can only move forward thanks to a delicate dance between patients and technology.
 
 
 ## (4)EsoGlove:
+
+https://drive.google.com/open?id=1x1Wkq4NLvw6cm487W_21wz_7EfGybn5v
+
  uses an intuitive control mechanism that involves the coupling of electromyography and radio-frequency identification technologies. With this feature, the robotic glove can detect a patient's intent to perform a hand action on a particular object, such as picking up a pen or holding a mug. By interpreting the muscle signals of the wearer, the robotic glove can help the patient move the fingers to accomplish the specific tasks, involving objects of various shapes and sizes, in an intuitive manner.
 
 
 ## (5)FingerReader: A wearable reading device
+
+https://drive.google.com/open?id=17AsNpoQMAaXA3qdsam-CZoVb7moOIaGL
+
 FingerReader is an index-ﬁnger wearable device that
 supports the VI in reading printed text by scanning with
 the ﬁnger (see Figure 1c). The design continues the work
@@ -168,8 +202,10 @@ interface for users and easily orient the device.
 
 ### (PDF) FingerReader: A Wearable Device to Support Text Reading on the Go. Available from: https://www.researchgate.net/publication/266656227_FingerReader_A_Wearable_Device_to_Support_Text_Reading_on_the_Go [accessed Aug 31 2018].
 
+## (6)Active Hand
 
-## (6)Active Hands
+https://drive.google.com/open?id=1Ry1oG92G6yRhlhWwDroaDaZ52XpihQSN
+
  make gripping aids that gently, yet firmly hold your hand into a gripping shape enabling you to hold tightly onto objects from hammers to garden tools; gym equipment to wii controllers; ski-outriggers to boat tillers; adaptive bike handles to musical instruments; and many more. Our gripping aids are designed so that the user can put them on independently.
 Our gripping aids are ideal for tetraplegic/quadriplegics, those with Cerebral Palsy, stroke recovery or any disability that affects hand function. Some of our products are also suitable for those with limb difference. 
 
@@ -179,6 +215,9 @@ Our gripping aids are ideal for tetraplegic/quadriplegics, those with Cerebral P
 
 
 (7)Sensor
+
+https://drive.google.com/open?id=1Zu-bderGggIEGTzKdF2KGWycQnAGwxja
+
  Technology that Captures Patient’s Movement and Transferring the data
 The Bending Sensor is a variable resistor that changes as it is bent. The sensor is a 9-axis movement & position sensor that consists of 3 acceleration channels, 3 angular rate channels and 3 magnetic field channels that measures wrist movements. They are connected to a computer system which can accurately compute the amount of individual finger movements.
 
@@ -186,17 +225,24 @@ The Bending Sensor is a variable resistor that changes as it is bent. The senso
 
 ## Newspaper reference:
 
-
+https://drive.google.com/open?id=1nMG_H5bP9lZwOODWAe3CNiKajZ4alKWJ
 
 
 # DOCUMENTS REVIEW
  As per the given need statement we have understood the necessity of divyangs ,By finding information in web for facing problem like while eating ,drinking and day-to-day activities .
+
+https://drive.google.com/open?id=1wjNicOf53pegc4wQmcmNGM5EJluY1-6V
+
+https://drive.google.com/open?id=1wjNicOf53pegc4wQmcmNGM5EJluY1-6V
+
 For such people the advanced technology have helped with more advanced gadgets like robotic arms , google spoon ,eye controlled robotic arm. which cannot only see the surrounding but at a time it interacts with surroundings.
 For better understanding the need of the disabled people theoretical knowledge is not sufficient, hence for better understanding we have been visited to disabled people and interacted with them, known their minor problems for day to day activity         
 
 
 In above figure with blue shirt a child who cannot fold his elbow due to polio. Hence he need to face many problems for basic activities. 
 Further we came to know that he needs a special person to take care of him.
+
+https://drive.google.com/open?id=1eehMZ1MPUdOz2asJSfYnUPQI8_LKWUcH
 
 On further enquiry his main problem is to have food with his own hand ,so as a basic need he said that a device which would make him to eat food can help him .so as  his problem the existing solution is eye controlled robot ,advanced robotic arm which are available in market.
 
